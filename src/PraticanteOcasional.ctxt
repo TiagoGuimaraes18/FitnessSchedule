@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=PraticanteOcasional
+comment1.params=
+comment1.target=PraticanteOcasional()
+comment1.text=\r\n\ Construtor\ vazio\ da\ Classe\ Amador\r\n
+comment2.params=id\ nome\ email\ morada\ idade\ peso\ altura\ genero\ freqCardiaca\ treinos\ atividade
+comment2.target=PraticanteOcasional(int,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ int,\ float,\ int,\ java.lang.String,\ int,\ java.util.List,\ java.util.List)
+comment2.text=\r\n\ \r\n\ @param\ id\r\n\ @param\ nome\r\n\ @param\ email\r\n\ @param\ morada\r\n\ @param\ idade\r\n\ @param\ peso\r\n\ @param\ altura\r\n\ @param\ genero\r\n\ @param\ freqCardiaca\r\n\ @param\ treinos\r\n\ @param\ atividade\r\n
+comment3.params=umPraticanteOcasional
+comment3.target=PraticanteOcasional(PraticanteOcasional)
+comment3.text=\r\n\ Construtor\ C\u00F3pia\ da\ Classe\ PraticanteOcasional\r\n\ \r\n\ @param\ umPraticanteOcasional\r\n
+comment4.params=
+comment4.target=double\ getGastoCalorico()
+comment4.text=\r\n\ Devolve\ o\ valor\ de\ gasto\ cal\u00F3rico\r\n\ \r\n\ @return\r\n
+comment5.params=gastoCalorico
+comment5.target=void\ setGastoCalorico(double)
+comment5.text=\r\n\ Atualiza\ o\ valor\ de\ gasto\ cal\u00F3rico\r\n\ \r\n\ @param\ gastoCalorico\r\n
+comment6.params=o
+comment6.target=boolean\ equals(java.lang.Object)
+comment6.text=\r\n\ M\u00E9todo\ de\ igualdade\ entre\ dois\ objetos\ do\ tipo\ PraticanteOcasional\r\n\ \r\n\ @param\ o\ objeto\ que\ ser\u00E1\ comparado\r\n\ @return\ booleano\ true\ ou\ false\r\n
+comment7.params=
+comment7.target=java.lang.String\ toString()
+comment7.text=\r\n\ Mostra\ dados\ referentes\ ao\ tipo\ Amador\r\n\ \r\n\ @return\r\n
+comment8.params=
+comment8.target=PraticanteOcasional\ clone()
+comment8.text=\r\n\ M\u00E9todo\ que\ clona\ um\ objeto\ do\ tipo\ Amador\r\n\ \r\n\ @return\r\n
+numComments=9

@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Profissional
+comment1.params=
+comment1.target=Profissional()
+comment1.text=\r\n\ Construtor\ vazio\ da\ Classe\ Amador\r\n
+comment2.params=id\ nome\ email\ morada\ idade\ peso\ altura\ genero\ freqCardiaca\ treinos\ atividade
+comment2.target=Profissional(int,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ int,\ float,\ int,\ java.lang.String,\ int,\ java.util.List,\ java.util.List)
+comment2.text=\r\n\ Construtor\ parametrizado\ da\ Classe\ Profissional\r\n\ \r\n\ @param\ id\ \ \ \ \ \ \ \ \ \ \ id\ do\ Utilizador\r\n\ @param\ nome\ \ \ \ \ \ \ \ \ nome\ do\ Utilizador\r\n\ @param\ email\ \ \ \ \ \ \ \ email\ do\ Utilizador\r\n\ @param\ morada\ \ \ \ \ \ \ morada\ do\ utilizador\r\n\ @param\ idade\ \ \ \ \ \ \ \ idade\ do\ utilizador\r\n\ @param\ peso\ \ \ \ \ \ \ \ \ peso\ do\ utilizador\r\n\ @param\ altura\ \ \ \ \ \ \ altura\ do\ utilizador\r\n\ @param\ genero\ \ \ \ \ \ \ genero\ do\ utilizador\r\n\ @param\ freqCardiaca\ frequencia\ Cardiaca\ do\ utilizador\r\n\ @param\ planosTreino\ planos\ de\ treino\ associados\ ao\ Utilizador\r\n\ @param\ atividade\ \ \ \ atividades\ de\ treino\ associados\ ao\ Utilizador\r\n
+comment3.params=umProfissional
+comment3.target=Profissional(Profissional)
+comment3.text=\r\n\ Construtor\ C\u00F3pia\ da\ Classe\ Profissional\r\n\ \r\n\ @param\ umProfissional\r\n
+comment4.params=
+comment4.target=double\ getGastoCalorico()
+comment4.text=\r\n\ Devolve\ o\ valor\ de\ gasto\ cal\u00F3rico\r\n\ \r\n\ @return\r\n
+comment5.params=gastoCalorico
+comment5.target=void\ setGastoCalorico(double)
+comment5.text=\r\n\ Atualiza\ o\ valor\ de\ gasto\ cal\u00F3rico\r\n\ \r\n\ @param\ gastoCalorico\r\n
+comment6.params=o
+comment6.target=boolean\ equals(java.lang.Object)
+comment6.text=\r\n\ M\u00E9todo\ de\ igualdade\ entre\ dois\ objetos\ do\ tipo\ Profissional\r\n\ \r\n\ @param\ o\ objeto\ que\ ser\u00E1\ comparado\r\n\ @return\ booleano\ true\ ou\ false\r\n
+comment7.params=
+comment7.target=java.lang.String\ toString()
+comment7.text=\r\n\ Mostra\ dados\ referentes\ ao\ tipo\ Amador\r\n\ \r\n\ @return\r\n
+comment8.params=
+comment8.target=Profissional\ clone()
+comment8.text=\r\n\ M\u00E9todo\ que\ clona\ um\ objeto\ do\ tipo\ Profissional\r\n\ \r\n\ @return\r\n
+numComments=9

@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Menu
+comment1.params=
+comment1.target=int\ mInicial()
+comment10.params=calorias
+comment10.target=void\ mCalculoAtiv(java.util.Map)
+comment11.params=s
+comment11.target=void\ mCalculoPlano(java.lang.String)
+comment2.params=
+comment2.target=java.lang.String[]\ mRegistarUsuario()
+comment2.text=\r\n\ Menu\ para\ registar\ um\ utilizador\ novo\r\n\ \r\n\ @return\ Array\ de\ strings\ com\ os\ dados\ do\ utilizador\r\n
+comment3.params=
+comment3.target=java.util.ArrayList\ mRegistarPlanoDeTreino()
+comment3.text=\r\n\ Permite\ registar\ os\ Planos\ de\ Treino\r\n\ \r\n\ @return\r\n
+comment4.params=
+comment4.target=int\ mDoUtilizador()
+comment5.params=
+comment5.target=int\ mIdPlanoTreino()
+comment6.params=
+comment6.target=int\ mLogin()
+comment7.params=
+comment7.target=int\ mLoginError()
+comment8.params=info
+comment8.target=void\ mToStringUtilizador(java.lang.String)
+comment9.params=
+comment9.target=java.util.ArrayList\ mRegistarAtividade()
+numComments=12
